@@ -24,8 +24,6 @@
 
 ## 📦 Установка
 
-Установи библиотеку:
-
 ```bash
 pip install customtkinter
 ```
